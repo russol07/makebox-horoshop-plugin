@@ -20,6 +20,8 @@ Ask in English, Ukrainian or Russian; the assistant answers in your language.
   «Створи комплект чашка + тарілка зі знижкою 10%.»
 - "Give the customer new@example.com a 5% personal discount card."  
   «Дай покупцю new@example.com персональну знижку 5%.»
+- "Open the Horoshop workspace."  
+  «Відкрий панель Хорошопу.»
 
 ## Install
 In Claude Code:
@@ -42,6 +44,7 @@ On older Claude Code versions:
 
 ## What is included
 - Agent `makebox-horoshop-manager`.
+- Workspace panel beside the chat (`open_workspace`): orders with status, paid flag and tracking number, products by category with price, old price and stock, customers with discount cards.
 - Skills: connect and status, process orders, manage the catalog, manage customers and settings.
 - Field guide: languages, articles, categories, availability and stock, statuses, partial results.
 
