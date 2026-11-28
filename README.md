@@ -2,6 +2,25 @@
 
 Run your Horoshop online store from Claude: orders, statuses, the paid flag and tracking numbers, products by article with prices, discounts, stock, images, stickers, SEO and categories, bundles and customers. You approve every change.
 
+Also searched as: Хорошоп, Horoshop.ua, Хорошоп API, адмінка Хорошоп.
+
+## Who it is for
+For Ukrainian online stores built on Horoshop (Pro and B2B plans with API access) that want orders, catalog and customers managed from one chat.
+
+## What you can ask
+Ask in English, Ukrainian or Russian; the assistant answers in your language.
+
+- "Show today's Horoshop orders and mark order 1201 as paid with tracking number 20450000000077."  
+  «Покажи сьогоднішні замовлення Хорошопу й познач 1201 оплаченим з ТТН 20450000000077.»
+- "Update prices and stock for articles CUP-300-W and PLT-26."  
+  «Онови ціни й залишки для артикулів CUP-300-W і PLT-26.»
+- "Add a new vase to the Ceramics category with Ukrainian and Russian titles."  
+  «Додай нову вазу в категорію «Кераміка» з назвами українською й російською.»
+- "Create a bundle of the mug and the plate with a 10% discount."  
+  «Створи комплект чашка + тарілка зі знижкою 10%.»
+- "Give the customer new@example.com a 5% personal discount card."  
+  «Дай покупцю new@example.com персональну знижку 5%.»
+
 ## Install
 In Claude Code:
 
