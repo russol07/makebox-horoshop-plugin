@@ -9,6 +9,7 @@
     "url": "https://ua.makebox.ai"
   },
   "homepage": "https://ua.makebox.ai",
+  "repository": "https://github.com/russol07/makebox-horoshop-plugin",
   "documentationUrl": "https://ua.makebox.ai/support",
   "supportUrl": "https://ua.makebox.ai/support",
   "license": "LicenseRef-MakeBox-Proprietary",
