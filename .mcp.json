@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "makebox-horoshop": {
+      "type": "http",
+      "url": "https://ua.makebox.ai/mcp/horoshop"
+    }
+  }
+}

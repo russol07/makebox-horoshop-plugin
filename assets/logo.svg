@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="MakeBox for Horoshop">
+  <title>MakeBox for Horoshop</title>
+  <!-- MakeBox family: dark hexagon, a white storefront with an awning, an orange door. No marks of the service. -->
+  <path d="M200 26 L352 112 V288 L200 374 L48 288 V112 Z" fill="#262626" stroke="#262626" stroke-width="28" stroke-linejoin="round"/>
+  <path fill="#ffffff" d="M112 132 H288 L304 176 H96 Z"/>
+  <path fill="#262626" d="M140 132 h14 l-6 44 h-14 Z M186 132 h14 l-2 44 h-14 Z M232 132 h14 l2 44 h-14 Z"/>
+  <path fill="#ffffff" d="M112 188 H288 V296 H112 Z"/>
+  <path fill="#f07a2c" d="M176 228 H224 V296 H176 Z"/>
+  <path fill="#262626" d="M128 210 H162 V246 H128 Z M238 210 H272 V246 H238 Z"/>
+</svg>
