@@ -1,6 +1,6 @@
 {
   "name": "makebox-horoshop",
-  "description": "MakeBox for Horoshop: Claude plugin and connector for Ukrainian online sellers. Not affiliated with Horoshop.",
+  "description": "Store Manager for Horoshop by MakeBox: Claude plugin and connector for Ukrainian online stores. Not affiliated with Horoshop.",
   "owner": {
     "name": "MakeBox AI",
     "email": "sales@makebox.ai",
@@ -10,8 +10,9 @@
     {
       "name": "makebox-horoshop",
       "source": "./",
-      "description": "Horoshop store assistant for Claude: review orders, change statuses and the paid flag, write Nova Poshta or Ukrposhta tracking numbers (ТТН) into orders, create and update products by article with prices, discounts, stock per warehouse, images, stickers, SEO and categories, manage bundles and customers. Uses your own Horoshop admin login; you approve every change.",
-      "version": "0.1.0"
+      "description": "Manage your Horoshop (Хорошоп) online store from chat: orders, statuses, payments and tracking numbers (ТТН), products, prices, discounts, sales and stock, price list import, sales reports, catalog audit, and product descriptions with SEO in Ukrainian and Russian. You approve every change.",
+      "version": "0.2.0",
+      "category": "productivity"
     }
   ]
 }

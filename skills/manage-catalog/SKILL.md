@@ -1,11 +1,11 @@
 ---
 name: manage-catalog
-description: Find Horoshop products and categories, create products, change names, descriptions, prices, old prices, discounts, availability or stock per warehouse, images, stickers and SEO, move products to another category, and manage product bundles.
+description: Find and edit Horoshop (Хорошоп) products and categories - create products, change names, prices, old prices, discounts, availability or stock per warehouse, images, stickers and SEO, move products between categories and manage bundles. Use for "update prices", "онови ціни", "зміни залишки", "зроби знижку", "додай товар", "створи комплект", "обнови цены".
 ---
 
 # Manage the catalog
 
-Read the [Horoshop field guide](../../references/horoshop-field-guide.md).
+Read the [Horoshop field guide](../../references/horoshop-field-guide.md) and the [store rules](../../references/store-rules.md).
 
 1. Find: `list_categories` (category tree, `parent` 0 is the root), `list_products` by `category_id`, `articles` or `shown`; ask only for the `fields` you need.
 2. Edit: build a table (article, field, old value, new value), get approval, then `upsert_products` with `confirm: true` (up to 100 per call). Report `response.log` per article.

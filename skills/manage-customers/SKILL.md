@@ -1,6 +1,6 @@
 ---
 name: manage-customers
-description: Look up Horoshop customers, add or update them by email with phone, default delivery address, newsletter consent, personal discount and a manager note, and read store settings such as currencies, delivery and payment options.
+description: Look up Horoshop (Хорошоп) customers, add or update them by email with phone, delivery address, newsletter consent, personal discount and a manager note, and read store settings such as currencies, delivery and payment options. Use for "find a customer", "знайди покупця", "персональна знижка", "способи доставки", "способи оплати", "скидка покупателю".
 ---
 
 # Manage customers and settings

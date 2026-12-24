@@ -1,7 +1,7 @@
-# Connection and plans
+# Connection and plan
 
-- MakeBox for Horoshop is part of MakeBox for Ukraine: one account and one subscription for the Nova Poshta, Prom, Horoshop and Ukrposhta connectors.
-- The seller adds the store on https://ua.makebox.ai/account/connections: the shop address, and the login and password of a separate admin created for MakeBox in the Horoshop admin (Settings → Admins), so it can be switched off on its own. They are checked right away and stored encrypted. The assistant never sees them and must never ask for them in the chat.
+- Store Manager for Horoshop by MakeBox is its own app with its own account page: https://ua.makebox.ai/account/horoshop. The plan, the store, the demo store and the assistants' access are all there.
+- The seller adds the store on that page: the shop address, and the login and password of a separate admin created for MakeBox in the Horoshop admin (Settings → Admins), so it can be switched off on its own. They are checked right away and stored encrypted. The assistant never sees them and must never ask for them in the chat.
 - The Horoshop API is available on the Pro and B2B plans of Horoshop.
-- `get_account_status` shows whether the login works. Plans and active connectors are managed on https://ua.makebox.ai/account; plan options are on https://ua.makebox.ai/pricing.
+- `get_account_status` shows whether the app is active and the login works, and gives the page link.
 - Problems that keep happening: sales@makebox.ai.

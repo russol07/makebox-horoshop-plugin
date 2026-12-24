@@ -1,8 +1,10 @@
-# MakeBox for Horoshop
+# Store Manager for Horoshop by MakeBox
 
-Run your Horoshop online store from Claude: orders, statuses, the paid flag and tracking numbers, products by article with prices, discounts, stock, images, stickers, SEO and categories, bundles and customers. You approve every change.
+Manage your Horoshop (Хорошоп) online store from Claude in plain words: orders and tracking numbers, products, prices, discounts and stock, sales, price lists, sales reports, catalog checks and product texts. You approve every change.
 
-Also searched as: Хорошоп, Horoshop.ua, Хорошоп API, адмінка Хорошоп.
+**Українською:** керуйте своїм магазином на Хорошопі з чату Claude: замовлення й ТТН, товари, ціни, знижки й залишки, акції, прайси постачальників, звіти з продажів, перевірка каталогу, описи товарів і SEO українською та російською. Кожну зміну підтверджуєте ви.
+
+**По-русски:** управляйте своим магазином на Хорошоп из чата Claude: заказы и ТТН, товары, цены, скидки и остатки, акции, прайсы, отчёты, описания товаров и SEO. Каждое изменение подтверждаете вы.
 
 ## Who it is for
 For Ukrainian online stores built on Horoshop (Pro and B2B plans with API access) that want orders, catalog and customers managed from one chat.
@@ -20,6 +22,16 @@ Ask in English, Ukrainian or Russian; the assistant answers in your language.
   «Створи комплект чашка + тарілка зі знижкою 10%.»
 - "Give the customer new@example.com a 5% personal discount card."  
   «Дай покупцю new@example.com персональну знижку 5%.»
+- "Check my catalog: which products have no photo, description or SEO?"  
+  «Перевір каталог: у яких товарів немає фото, опису чи SEO?»
+- "Make a 15% sale on the Mugs category until Sunday."  
+  «Зроби акцію −15% на категорію «Чашки» до неділі.»
+- "Update prices and stock from this supplier file."  
+  «Онови ціни й залишки з цього прайсу.»
+- "What is running out and what should I order?"  
+  «Що закінчується і що замовити в постачальника?»
+- "Give me a sales report for the week."  
+  «Зроби звіт з продажів за тиждень.»
 - "Open the Horoshop workspace."  
   «Відкрий панель Хорошопу.»
 
@@ -38,24 +50,49 @@ On older Claude Code versions:
 ```
 
 ## How it works
-1. Sign in at https://ua.makebox.ai with your MakeBox login and choose a plan that includes Horoshop.
-2. In the Horoshop admin (Settings → Admins) create a separate admin for MakeBox. On https://ua.makebox.ai/account/connections paste the shop address and that admin's login and password. They are checked right away and stored encrypted; the assistant never sees them. The Horoshop API is on the Pro and B2B plans of Horoshop.
+1. Sign in at https://ua.makebox.ai/account/horoshop with Google or your email and start the plan, or turn on the free demo store.
+2. In the Horoshop admin (Settings → Admins) create a separate admin for MakeBox. On https://ua.makebox.ai/account/horoshop paste the shop address and that admin's login and password. They are checked right away and stored encrypted; the assistant never sees them. The Horoshop API is on the Pro and B2B plans of Horoshop.
 3. Install this plugin (it adds the connector `https://ua.makebox.ai/mcp/horoshop`) and sign in when Claude asks.
 
 ## What is included
-- Agent `makebox-horoshop-manager`.
+- Agent `makebox-horoshop-manager`: runs the store as a manager would. It chooses the right skill, shows the plan, makes the change after your approval and checks the result.
 - Workspace panel beside the chat (`open_workspace`): orders with status, paid flag and tracking number, products by category with price, old price and stock, customers with discount cards.
-- Skills: connect and status, process orders, manage the catalog, manage customers and settings.
+- 12 skills:
+  - `run-store-day`: what is new and what to do first
+  - `process-orders`: statuses, the paid flag, tracking numbers
+  - `check-payments`: your bank statement against unpaid orders
+  - `manage-catalog`: products, prices, stock, categories, bundles
+  - `import-price-list`: prices and stock from a supplier's file
+  - `run-promotion`: start and end a sale
+  - `control-stock`: what is running out and what to order
+  - `report-sales`: sales for a day, week or month
+  - `check-catalog`: missing photos, texts, SEO and wrong prices
+  - `write-product-texts`: names, descriptions and SEO in Ukrainian and Russian
+  - `manage-customers`: customers, discounts, store settings
+  - `connect-horoshop`: connection and status
+- Store rules: how prices, stock, orders and buyers are handled before and after every change.
 - Field guide: languages, articles, categories, availability and stock, statuses, partial results.
 
-## Works with MakeBox for Nova Poshta
-With both connectors in one chat, the assistant can take an order, create a Nova Poshta waybill after your approval and write its number back into the Horoshop order.
+## What the tools can change
+Reading changes nothing. These five tools write to your live store, and only after you approve the exact change:
 
-## Safety
-- Every change is shown to you and sent only with your explicit approval.
-- MakeBox does not store your buyers' names, phones or addresses.
+- `update_orders`: order status, the paid flag and the tracking number.
+- `upsert_products`: creates products and changes names, texts, prices, discounts, stock, photos, stickers, SEO and category.
+- `upsert_product_sets` and `remove_product_sets`: create, change and delete bundles. The products themselves stay.
+- `upsert_customers`: customer details, personal discount and the manager note.
+
+The plugin does not create orders, delete products, take payments or send messages to buyers.
+
+## Data and access
+- The plugin talks to one server, `https://ua.makebox.ai/mcp/horoshop`, run by MakeBox. For store data that server calls only the API of your own Horoshop store.
+- Horoshop has no API keys or OAuth: its official API signs in with a store admin's login and password. That is why you create a separate admin for MakeBox and can delete it at any time. It is entered on ua.makebox.ai, stored encrypted and never shown to Claude.
+- Order and customer data is read from your store when you ask and passed to the chat. MakeBox does not store your buyers' names, phones or addresses.
+- The plugin contains only text files and images. It runs no scripts and installs nothing on your computer.
+
+## Plan
+This is a paid service. The current plan is on https://ua.makebox.ai/horoshop. The demo store with sample data works without payment.
 
 ## Support
 sales@makebox.ai
 
-MakeBox for Horoshop is a product of MakeBox AI (Cyfra LLC). It is not affiliated with, endorsed or sponsored by Horoshop.
+Store Manager for Horoshop by MakeBox is an independent product of MakeBox AI (Cyfra LLC). It is not affiliated with, endorsed or sponsored by Horoshop. Horoshop is a trademark of its owner.
