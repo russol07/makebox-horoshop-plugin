@@ -51,7 +51,7 @@ On older Claude Code versions:
 
 ## How it works
 1. Sign in at https://ua.makebox.ai/account/horoshop with Google or your email and start the plan, or turn on the free demo store.
-2. In the Horoshop admin (Settings → Admins) create a separate admin for MakeBox. On https://ua.makebox.ai/account/horoshop paste the shop address and that admin's login and password. They are checked right away and stored encrypted; the assistant never sees them. The Horoshop API is on the Pro and B2B plans of Horoshop.
+2. Connect your store on the same account page with Horoshop API access that you create for MakeBox. See [Horoshop API access](#horoshop-api-access). The Horoshop API is on the Pro and B2B plans of Horoshop.
 3. Install this plugin (it adds the connector `https://ua.makebox.ai/mcp/horoshop`) and sign in when Claude asks.
 
 ## What is included
@@ -85,9 +85,22 @@ The plugin does not create orders, delete products, take payments or send messag
 
 ## Data and access
 - The plugin talks to one server, `https://ua.makebox.ai/mcp/horoshop`, run by MakeBox. For store data that server calls only the API of your own Horoshop store.
-- Horoshop has no API keys or OAuth: its official API signs in with a store admin's login and password. That is why you create a separate admin for MakeBox and can delete it at any time. It is entered on ua.makebox.ai, stored encrypted and never shown to Claude.
+- Claude signs in to MakeBox with OAuth. Your store access is not part of that sign-in and does not pass through the chat, MCP or Claude.
 - Order and customer data is read from your store when you ask and passed to the chat. MakeBox does not store your buyers' names, phones or addresses.
 - The plugin contains only text files and images. It runs no scripts and installs nothing on your computer.
+
+## Horoshop API access
+Horoshop offers its API to outside services. Its [API page](https://horoshop.ua/ua/api/) says: «API платформи Хорошоп - надає стороннім додаткам можливість взаємодіяти з сайтами і базами даних інтернет-магазинів» (the API gives third-party applications the ability to interact with the sites and databases of online stores).
+
+Horoshop documents no API keys and no OAuth. Its [API documentation](https://horoshop.notion.site/api-doc) says to create a login and a password for the API in the store admin: «Логін і пароль - необхідно створити в адмінпанелі сайту, вкладка Налаштування — Адміни».
+
+So the API credential is a login and a password that you create for MakeBox:
+
+- Create a separate admin only for MakeBox. Do not use your own login.
+- Enter it in your MakeBox account settings, https://ua.makebox.ai/account/horoshop. MakeBox receives it there and checks it with your store.
+- MakeBox stores it encrypted (AES-256-GCM) and uses it only to call your store's API. It is never shown again and never given to Claude.
+- A Horoshop admin can do what an admin can do in your store. The connector changes only what [What the tools can change](#what-the-tools-can-change) lists.
+- To end access, remove the connection on https://ua.makebox.ai/account/connections or delete that admin in Horoshop.
 
 ## Plan
 This is a paid service. The current plan is on https://ua.makebox.ai/horoshop. The demo store with sample data works without payment.

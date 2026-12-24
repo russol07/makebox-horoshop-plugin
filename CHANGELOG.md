@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+- README: how Horoshop API access works, with links to the official Horoshop pages, what MakeBox receives and how to end access.
+- Connection guide: a separate admin only for MakeBox, never the owner's own login.
+
 ## 0.2.0
 
 - New name: Store Manager for Horoshop by MakeBox.

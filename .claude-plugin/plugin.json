@@ -1,7 +1,7 @@
 {
   "name": "makebox-horoshop",
   "displayName": "Store Manager for Horoshop by MakeBox",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Manage your Horoshop (Хорошоп) online store from chat: orders, statuses, payments and tracking numbers (ТТН), products, prices, discounts, sales and stock, price list import, sales reports, catalog audit, and product descriptions with SEO in Ukrainian and Russian. You approve every change.",
   "icon": "./.claude-plugin/icon.png",
   "author": {
